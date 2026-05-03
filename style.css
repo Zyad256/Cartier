@@ -1,0 +1,371 @@
+:root {
+  --cartier-red: #8f001a;
+  --cartier-gold: #c5a059;
+  --text-dark: #222222;
+  --bg-light: #ffffff;
+  --bg-offwhite: #f9f9f9;
+  --white: #ffffff;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background-color: var(--cartier-red);
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.logo a {
+  text-decoration: none;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-family: var(--font-heading);
+  color: var(--white);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin: 0 15px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--white);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: color 0.3s;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--cartier-gold);
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+}
+
+.nav-icons a {
+  color: var(--white);
+  font-size: 18px;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+.nav-icons a:hover {
+  color: var(--cartier-gold);
+}
+
+/* Hero Section */
+.hero {
+  height: 85vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3)),
+    url("images/5.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--white);
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 20px;
+  animation: fadeIn 1.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h2 {
+  font-family: var(--font-heading);
+  font-size: 4.5rem;
+  margin-bottom: 20px;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 16px 36px;
+  background-color: var(--cartier-red);
+  color: var(--white);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  border: 1px solid var(--cartier-red);
+}
+
+.btn:hover {
+  background-color: #6a0013;
+  border-color: #6a0013;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--cartier-red);
+  border-color: var(--cartier-red);
+}
+
+.btn-outline:hover {
+  background-color: var(--cartier-red);
+  color: var(--white);
+}
+
+/* Common Section Styles */
+.section-title {
+  text-align: center;
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  color: var(--text-dark);
+  margin-bottom: 60px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* Best Products */
+.bestproduct {
+  padding: 100px 5%;
+  background-color: var(--bg-light);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  text-align: center;
+  cursor: pointer;
+  group: hover;
+}
+
+.img-wrapper {
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.05);
+}
+
+.product-card h4 {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  font-weight: 400;
+  color: var(--text-dark);
+}
+
+.product-card p {
+  color: #666;
+  font-size: 1.1rem;
+  font-weight: 300;
+}
+
+/* Reviews / Legacy */
+.reviews {
+  padding: 100px 5%;
+  background-color: var(--bg-offwhite);
+}
+
+.legacy-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.legacy-content img {
+  width: 50%;
+  height: 500px;
+  object-fit: cover;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.legacy-text {
+  width: 50%;
+}
+
+.legacy-text p {
+  font-size: 1.05rem;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.9;
+  font-weight: 300;
+}
+
+/* Page specific sections */
+.page-reviews {
+  min-height: 70vh;
+}
+
+/* Contact Page */
+.contact-container {
+  max-width: 600px;
+  margin: 80px auto;
+  padding: 40px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 15px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--cartier-red);
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-info {
+  margin-top: 40px;
+  color: #555;
+  font-weight: 300;
+}
+
+.contact-title {
+  margin-bottom: 20px;
+}
+
+.contact-subtitle {
+  color: #666;
+  font-weight: 300;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--text-dark);
+  color: var(--white);
+  padding: 80px 5% 30px;
+  text-align: center;
+}
+
+.social-icons {
+  margin-bottom: 40px;
+}
+
+.social-icons a {
+  color: var(--white);
+  font-size: 26px;
+  margin: 0 67px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: var(--cartier-gold);
+}
+
+.footer-links {
+  margin-bottom: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--white);
+}
+
+.copyright {
+  color: #777;
+  font-size: 12px;
+  border-top: 1px solid #333;
+  padding-top: 30px;
+  letter-spacing: 1px;
+}
